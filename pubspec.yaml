@@ -1,0 +1,10 @@
+name: speech_demo
+description: A new Flutter project
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  speech_to_text: ^7.3.0
